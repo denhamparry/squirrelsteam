@@ -1,9 +1,10 @@
 ---
-title: "#1415 Gameday: TBC (Home, CISC)"
+title: "#1415 Gameday: Penarth RFC (Home, CISC)"
 type: match
 start: 2026-12-13T10:00:00+00:00
 end: 2026-12-13T12:00:00+00:00
 home: true
+opponent: Penarth RFC
 location: Cardiff International Sports Campus (CISC), Leckwith Rd, Cardiff CF11 8AZ
 ---
 
